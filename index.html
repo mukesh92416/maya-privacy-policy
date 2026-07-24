@@ -1,20 +1,126 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Maya AI Companion - Privacy Policy</title><style>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maya AI Companion - Privacy Policy</title>
+<style>
 :root{--p:#6558F5;--bg:#f5f7fb}body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:var(--bg);color:#222;line-height:1.7}header{background:linear-gradient(135deg,var(--p),#4f46e5);color:#fff;padding:48px 24px}.wrap{max-width:1100px;margin:auto;padding:24px}.card{background:#fff;padding:28px;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,.08);margin:18px 0}h2{color:var(--p)}table{width:100%;border-collapse:collapse}th,td{border-bottom:1px solid #ddd;padding:10px;text-align:left}th{background:#f0efff}.note{background:#eef2ff;border-left:4px solid var(--p);padding:12px}footer{text-align:center;padding:30px;color:#666}
-</style></head><body>
-<header><h1>Maya AI Companion</h1><p><b>Privacy Policy</b><br>Effective Date: July 19, 2026<br>Last Updated: July 19, 2026</p></header>
+</style>
+</head>
+<body>
+<header>
+<h1>Maya AI Companion</h1>
+<p><b>Privacy Policy</b><br>Effective Date: July 24, 2026<br>Last Updated: July 24, 2026</p>
+</header>
 <div class="wrap">
-<div class="card"><h2>Introduction</h2><p>Thank you for using <b>Maya AI Companion</b>. This Privacy Policy explains what information is collected, how it is used, and how it is protected.</p></div>
-<div class="card"><h2>Information We Collect</h2><ul><li>Email address for account management.</li><li>User preferences (theme, language, settings).</li><li>Conversation history stored only on your device.</li><li>Your OpenRouter API key if you choose to provide one.</li></ul></div>
-<div class="card"><h2>Account System</h2><p>Maya uses its own authentication system powered by a developer-managed Flask backend. Account information is used only for account creation, authentication, and account management.</p><div class="note">Passwords should always be securely stored by the backend using industry-standard hashing techniques.</div></div>
-<div class="card"><h2>Conversation History</h2><p>Your conversations remain stored only on your device and are not uploaded to the developer-managed backend during normal operation.</p></div>
-<div class="card"><h2>OpenRouter API Keys</h2><ul><li>You provide your own OpenRouter API key.</li><li>The key stays on your device.</li><li>The developer cannot view your API key.</li><li>The key is used only for direct communication with OpenRouter.</li></ul></div>
-<div class="card"><h2>How We Use Information</h2><ul><li>Authenticate your account.</li><li>Provide AI conversations.</li><li>Remember preferences.</li><li>Maintain local conversation continuity.</li><li>Improve reliability and security.</li></ul></div>
-<div class="card"><h2>Advertising</h2><p>Maya uses Google AdMob. Google may collect anonymous device information according to its own privacy policy.</p></div>
-<div class="card"><h2>Third-Party Services</h2><table><tr><th>Service</th><th>Purpose</th><th>Policy</th></tr><tr><td>OpenRouter</td><td>AI Inference</td><td>https://openrouter.ai/privacy</td></tr><tr><td>Google AdMob</td><td>Advertising</td><td>https://policies.google.com/privacy</td></tr></table></div>
-<div class="card"><h2>Data Storage</h2><table><tr><th>Data</th><th>Location</th></tr><tr><td>Account Information</td><td>Developer-managed Flask backend</td></tr><tr><td>Conversation History</td><td>User device only</td></tr><tr><td>OpenRouter API Key</td><td>User device only</td></tr><tr><td>Preferences</td><td>User device</td></tr></table></div>
-<div class="card"><h2>Your Rights</h2><ul><li>You may delete your account from within Maya.</li><li>You may remove your OpenRouter API key at any time.</li><li>You may stop using Maya whenever you choose.</li><li>You may contact the developer for privacy questions.</li></ul></div>
-<div class="card"><h2>Security</h2><p>Reasonable safeguards are used to protect your information. No Internet transmission or storage system can guarantee absolute security.</p></div>
-<div class="card"><h2>Children's Privacy</h2><p>Maya is not intended for children under 13 years of age.</p></div>
-<div class="card"><h2>Policy Updates</h2><p>This policy may be updated from time to time. Changes will be reflected by updating the Last Updated date.</p></div>
-<div class="card"><h2>Contact</h2><p><b>Fracture Fusion</b><br>Email: <a href="mailto:mukeshray995531@gmail.com">mukeshray995531@gmail.com</a></p></div>
-</div><footer>© 2026 Fracture Fusion. All rights reserved.</footer></body></html>
+
+<div class="card">
+<h2>Introduction</h2>
+<p>Thank you for using <b>Maya AI Companion ("Maya")</b>. Your privacy is important to us. This Privacy Policy explains what information Maya collects, how it is used, and how it is protected.</p>
+</div>
+
+<div class="card">
+<h2>Information We Collect</h2>
+<ul>
+<li>Email address used to create and manage your Maya account via Firebase Authentication.</li>
+<li>User preferences such as theme, language, and application settings.</li>
+<li>Conversation data stored locally on your device.</li>
+<li>Your Groq API key if you choose to provide one.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Account Information</h2>
+<p>Maya uses <b>Firebase Authentication</b> (powered by Google) to manage accounts. When you create an account, your email address and authentication credentials are securely handled by Firebase's infrastructure. Maya does not operate its own authentication server — all account management is delegated to Firebase.</p>
+<div class="note">Firebase handles password security, session management, and account recovery. We never see or store your password.</div>
+</div>
+
+<div class="card">
+<h2>Conversation History</h2>
+<p>Your conversations are stored only on your device. They are not uploaded to any server during normal operation. You can clear your conversation history at any time from within the app.</p>
+</div>
+
+<div class="card">
+<h2>Groq API Key</h2>
+<ul>
+<li>You may provide your own Groq API key for AI inference.</li>
+<li>The key is stored securely on your device using encrypted platform storage (Keystore).</li>
+<li>The developer cannot view or access your API key.</li>
+<li>The key is used only for direct communication with the Groq API.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>How We Use Your Information</h2>
+<ul>
+<li>Authenticate your account via Firebase.</li>
+<li>Provide AI-powered conversations.</li>
+<li>Remember your preferences.</li>
+<li>Maintain local conversation continuity.</li>
+<li>Improve application stability and reliability.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Advertising</h2>
+<p>Maya displays advertisements using Google AdMob. Google may collect anonymous device information in accordance with <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.</p>
+</div>
+
+<div class="card">
+<h2>Third-Party Services</h2>
+<table>
+<tr><th>Service</th><th>Purpose</th><th>Privacy Policy</th></tr>
+<tr><td>Firebase Authentication (Google)</td><td>Account creation & sign-in</td><td><a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy</a></td></tr>
+<tr><td>GroqCloud</td><td>AI model inference</td><td><a href="https://groq.com/privacy" target="_blank">Groq Privacy Policy</a></td></tr>
+<tr><td>Google AdMob</td><td>Advertising</td><td><a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></td></tr>
+</table>
+</div>
+
+<div class="card">
+<h2>Where Your Data Lives</h2>
+<table>
+<tr><th>Data</th><th>Location</th></tr>
+<tr><td>Account credentials</td><td>Firebase (Google Cloud)</td></tr>
+<tr><td>Conversation history</td><td>Your device only</td></tr>
+<tr><td>Groq API key</td><td>Your device only (encrypted)</td></tr>
+<tr><td>App preferences</td><td>Your device</td></tr>
+</table>
+</div>
+
+<div class="card">
+<h2>Data Security</h2>
+<p>We use reasonable technical and organizational measures to protect your information. API keys are stored using your device's hardware-backed encrypted storage (Android Keystore / iOS Keychain). No method of electronic storage or transmission over the Internet is completely secure, however.</p>
+</div>
+
+<div class="card">
+<h2>Your Rights</h2>
+<ul>
+<li>You may delete your account at any time from within Maya.</li>
+<li>You may remove your Groq API key from the app whenever you choose.</li>
+<li>You may clear your conversation history at any time.</li>
+<li>You may stop using Maya whenever you choose.</li>
+<li>You may contact the developer for privacy-related questions.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Children's Privacy</h2>
+<p>Maya is not intended for children under 13 years of age. We do not knowingly collect personal information from children under 13.</p>
+</div>
+
+<div class="card">
+<h2>Changes to This Privacy Policy</h2>
+<p>This Privacy Policy may be updated periodically. Any changes will be published on this page with an updated effective date.</p>
+</div>
+
+<div class="card">
+<h2>Contact Us</h2>
+<p><b>Developer:</b> Fracture Fusion<br>
+<b>Email:</b> <a href="mailto:mukeshray995531@gmail.com">mukeshray995531@gmail.com</a></p>
+</div>
+
+</div>
+<footer>&copy; 2026 Fracture Fusion. All rights reserved.</footer>
+</body>
+</html>
